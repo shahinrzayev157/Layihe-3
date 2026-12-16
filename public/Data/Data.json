@@ -2,26 +2,26 @@
     "Meyveler": [
         {
             "id": 1,
-            "img": "/public/Data/Armud.png",
+            "img": "/Data/Armud.png",
             "title": "Armud",
             "info": "Armudun yaxşısını ayılar yeyər",
-            "price": "$ 10.99",
+            "price": "10.99",
             "description": "Meyve"
         },
         {
             "id": 2,
-            "img": "/src/assets/Turp.png",
+            "img": "/Data/Turp.png",
             "title": "Turp",
             "info": "Turpun sağlamlığa xeyri çoxdur",
-            "price": "18",
+            "price": "10.99",
             "description": "Meyve"
         },
         {
             "id": 3,
-            "img": "/src/assets/Qarpiz.png",
+            "img": "/Data/Qarpiz.png",
             "title": "Qarpuz",
             "info": "Yayda qarpız ən sevilən meyvələrdəndir",
-            "price": "$ 10.99",
+            "price": "10.99",
             "description": "Meyve"
         }
     ]

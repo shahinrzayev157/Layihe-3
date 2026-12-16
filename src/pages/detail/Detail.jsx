@@ -8,7 +8,7 @@ function Detail() {
   return (
     <>
       <div className="sekil-text flex  justify-evenly w-[88%] m-auto">
-        <img src={item.image} className="w-[40%] rounded-[5px] h-[70vh] object-cover " alt="" />
+        <img src={item.img} className="w-[40%] rounded-[5px] h-[70vh] object-cover " alt="" />
         <div className="text flex flex-col gap-[15px]">
           <h1 className="font-[550] text-[30px]">{item.title}</h1>
           <p className="text-[#828282]">{item.description}</p>
